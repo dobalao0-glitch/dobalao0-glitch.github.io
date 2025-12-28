@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>DY XITER</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    .box {
+      background: #1c1c1c;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 10px;
+      background: #00ff88;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔥 DY XITER 🔥</h1>
+<p>Selecione sua plataforma e plano</p>
+
+<div class="box">
+  <h2>ANDROID</h2>
+  <button onclick="comprar('Android 10 dias - R$44,99')">10 Dias — R$44,99</button>
+  <button onclick="comprar('Android 20 dias - R$64,99')">20 Dias — R$64,99</button>
+  <button onclick="comprar('Android 30 dias - R$79,99')">30 Dias — R$79,99</button>
+  <button onclick="comprar('Android Permanente - R$250,00')">Permanente — R$250,00</button>
+</div>
+
+<script>
+function comprar(plano) {
+  const numero = "SEU_NUMERO_AQUI";
+  const msg = encodeURIComponent(
+    "Olá, quero comprar: " + plano
